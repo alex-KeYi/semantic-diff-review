@@ -7,6 +7,8 @@ test-repo/**
 **/*.ts
 !assets/*.wasm
 node_modules/**
+!node_modules/web-tree-sitter/**
+!node_modules/web-tree-sitter/**/*
 esbuild.js
 tsconfig.json
 eslint.config.mjs

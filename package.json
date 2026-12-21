@@ -3,7 +3,7 @@
   "displayName": "Semantic Diff Review",
   "description": "Review large PRs and big diffs by seeing only which functions, classes, and methods changed.",
   "icon": "icon.png",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "publisher": "alex-KeYi",
   "license": "MIT",
   "repository": {

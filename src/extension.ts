@@ -146,9 +146,7 @@ async function loadLanguages(context: vscode.ExtensionContext): Promise<{ ts: La
 		: path.join(assetsDir, 'tree-sitter.wasm');
 
 	await Parser.init({
-		locateFile: (file: string) => {
-			return coreWasm;
-		},
+    locateFile: () => coreWasm,
 	});
 
 	const ts = await Language.load(path.join(assetsDir, 'tree-sitter-typescript.wasm'));
