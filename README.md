@@ -3,7 +3,7 @@
 Review large PRs and messy diffs without scrolling through hundreds of changed lines.  
 See **which functions, classes, and methods actually changed** — added, modified, or removed — in a clean sidebar.
 
-![Demo](assets/demo-v2.gif)
+![Demo](https://raw.githubusercontent.com/alex-KeYi/semantic-diff-review/main/assets/demo.gif)
 
 ## Features
 
