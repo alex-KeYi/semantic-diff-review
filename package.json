@@ -3,14 +3,14 @@
   "displayName": "Semantic Diff Review",
   "description": "Review large PRs and big diffs by seeing only which functions, classes, and methods changed.",
   "icon": "icon.png",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "publisher": "alex-KeYi",
-    "repository": {
+  "license": "MIT",
+  "repository": {
     "type": "git",
     "url": "https://github.com/alex-KeYi/semantic-diff-review.git"
   },
   "engines": {
-    "license": "MIT",
     "vscode": "^1.90.0"
   },
   "categories": [
@@ -85,16 +85,16 @@
     "test": "vscode-test"
   },
   "devDependencies": {
+    "@types/vscode": "^1.90.0",
     "@types/mocha": "^10.0.10",
     "@types/node": "24.x",
-    "@types/vscode": "^1.90.0",
-    "@vscode/test-cli": "^0.0.15",
-    "@vscode/test-electron": "^3.0.0",
-    "esbuild": "^0.28.1",
+    "typescript-eslint": "^8.61.1",
     "eslint": "^10.5.0",
+    "esbuild": "^0.28.1",
     "npm-run-all": "^4.1.5",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.61.1"
+    "@vscode/test-cli": "^0.0.15",
+    "@vscode/test-electron": "^3.0.0"
   },
   "dependencies": {
     "web-tree-sitter": "^0.27.3"
