@@ -3,7 +3,7 @@
 Review large PRs and messy diffs without scrolling through hundreds of changed lines.  
 See **which functions, classes, and methods actually changed** — added, modified, or removed — in a clean sidebar.
 
-![Demo](assets/demo.gif)
+![Demo](assets/demo.gif?v=2)
 
 ## Features
 
