@@ -2,7 +2,8 @@
   "name": "semantic-diff-review",
   "displayName": "Semantic Diff Review",
   "description": "Review large PRs and big diffs by seeing only which functions, classes, and methods changed.",
-  "version": "0.1.0",
+  "icon": "icon.png",
+  "version": "0.1.1",
   "publisher": "alex-KeYi",
     "repository": {
     "type": "git",
