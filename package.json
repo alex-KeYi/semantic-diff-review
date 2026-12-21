@@ -1,0 +1,103 @@
+{
+  "name": "semantic-diff-review",
+  "displayName": "Semantic Diff Review",
+  "description": "Review large PRs and big diffs by seeing only which functions, classes, and methods changed.",
+  "version": "0.1.0",
+  "publisher": "alex-KeYi",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other",
+    "Programming Languages"
+  ],
+  "keywords": [
+    "git",
+    "diff",
+    "pr",
+    "review",
+    "semantic",
+    "symbols",
+    "typescript",
+    "javascript"
+  ],
+  "activationEvents": [
+    "onView:semantic-diff-review.changedSymbols"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "semantic-diff-review.showChangedSymbols",
+        "title": "Semantic Diff: Show Changed Symbols"
+      },
+      {
+        "command": "semantic-diff-review.refreshSymbols",
+        "title": "Semantic Diff: Refresh Changed Symbols",
+        "icon": "$(refresh)"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "semantic-diff-review",
+          "title": "Semantic Diff",
+          "icon": "$(git-compare)"
+        }
+      ]
+    },
+    "views": {
+      "semantic-diff-review": [
+        {
+          "id": "semantic-diff-review.changedSymbols",
+          "name": "Changed Symbols"
+        }
+      ]
+    },
+    "menus": {
+      "view/title": [
+        {
+          "command": "semantic-diff-review.refreshSymbols",
+          "when": "view == semantic-diff-review.changedSymbols",
+          "group": "navigation"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run package",
+    "compile": "npm run check-types && npm run lint && node esbuild.js",
+    "watch": "npm-run-all -p watch:*",
+    "watch:esbuild": "node esbuild.js --watch",
+    "watch:tsc": "tsc --noEmit --watch --project tsconfig.json",
+    "package": "npm run check-types && npm run lint && node esbuild.js --production",
+    "compile-tests": "tsc -p . --outDir out",
+    "watch-tests": "tsc -p . -w --outDir out",
+    "pretest": "npm run compile-tests && npm run compile && npm run lint",
+    "check-types": "tsc --noEmit",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.10",
+    "@types/node": "24.x",
+    "@types/vscode": "^1.90.0",
+    "@vscode/test-cli": "^0.0.15",
+    "@vscode/test-electron": "^3.0.0",
+    "esbuild": "^0.28.1",
+    "eslint": "^10.5.0",
+    "npm-run-all": "^4.1.5",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.61.1"
+  },
+  "dependencies": {
+    "web-tree-sitter": "^0.27.3"
+  },
+  "overrides": {
+    "diff": "^8.0.4",
+    "serialize-javascript": "^7.0.6"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}

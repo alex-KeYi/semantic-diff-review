@@ -1,0 +1,13 @@
+.vscode/**
+.vscode-test/**
+.out/**
+src/**
+test-repo/**
+**/*.map
+**/*.ts
+!assets/*.wasm
+node_modules/**
+esbuild.js
+tsconfig.json
+eslint.config.mjs
+.gitignore
