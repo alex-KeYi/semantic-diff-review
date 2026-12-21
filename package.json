@@ -4,7 +4,12 @@
   "description": "Review large PRs and big diffs by seeing only which functions, classes, and methods changed.",
   "version": "0.1.0",
   "publisher": "alex-KeYi",
+    "repository": {
+    "type": "git",
+    "url": "https://github.com/alex-KeYi/semantic-diff-review.git"
+  },
   "engines": {
+    "license": "MIT",
     "vscode": "^1.90.0"
   },
   "categories": [
